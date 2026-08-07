@@ -1,0 +1,6 @@
+{
+  "name": "Théophile KONGA MASSAMBA - Portfolio Ingénieur Informatique & IA",
+  "description": "Portfolio interactif d'ingénieur en informatique présentant 4 projets majeurs, démonstrations en direct, simulateur d'adéquation recruteur et assistant IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
